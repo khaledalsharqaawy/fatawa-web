@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>موسوعة الفتاوى</title>
+<meta name="description" content="فهرس موسوعة الفتاوى: الإسلام سؤال وجواب وفتاوى ابن باز، بحث بالكلمة وبالرقم وبالصوت، يعمل من غير إنترنت.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="top">
+  <h1 id="title">موسوعة الفتاوى</h1>
+  <p class="sub" id="sub">الإسلام سؤال وجواب وفتاوى ابن باز — <span id="count">…</span> فتوى في <span id="secs">…</span> قسم</p>
+
+  <form id="searchForm" role="search" class="search" autocomplete="off">
+    <label for="q" class="lbl">ابحث في العناوين</label>
+    <div class="row">
+      <input id="q" name="q" type="search" placeholder="اكتب كلمة، أو رقم فتوى زي ٦٢١٧" aria-describedby="scopeNote">
+      <button type="submit" id="go">ابحث</button>
+      <button type="button" id="mic" class="mic" aria-pressed="false">اتكلم</button>
+    </div>
+    <p id="scopeNote" class="note"></p>
+    <label class="chk"><input type="checkbox" id="allWords"> كل الكلمات لازم تكون موجودة</label>
+    <label class="chk"><input type="checkbox" id="allScope"> ابحث في كل الفهرس بدل القسم الحالي</label>
+  </form>
+
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+</header>
+
+<nav id="crumbs" class="crumbs" aria-label="مسار التصفح"></nav>
+
+<main id="main" tabindex="-1">
+  <h2 id="viewTitle" class="viewTitle" tabindex="-1">الأقسام</h2>
+  <div id="list" class="list"></div>
+  <p id="empty" class="empty" hidden></p>
+</main>
+
+<footer class="foot">
+  <p>جوه الموسوعة عناوين الفتاوى وروابطها بس. نص الفتوى بيتقرا من الموقع الأصلي.</p>
+  <p>فتاوى ابن باز للاستخدام الشخصي، وممنوع إعادة نشرها.</p>
+  <p class="hint">اختصارات: <b>/</b> للبحث، <b>Esc</b> للرجوع قسم أعلى.</p>
+</footer>
+
+<script src="data/sections.js"></script>
+<script src="data/questions.js"></script>
+<script src="data/baz.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
